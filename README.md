@@ -32,3 +32,7 @@ Kin:
 - **ki** — earth, the flat land beneath the sky-vault; an's necessary counterpart, the below to its above.
 - **nammu** — the primeval deep older even than the sky; the foundation an arises with.
 - Sibling-forces doing the work in the world an holds up: **til** (life), **silim** (peace).
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
